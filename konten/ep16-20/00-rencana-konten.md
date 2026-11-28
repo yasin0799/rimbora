@@ -278,3 +278,23 @@ Setelah draf pertama selesai, saya tinjau ulang. Ini kekurangan yang saya temuka
 - Pengikut baru per episode dan jumlah pemain yang hadir di Friday Campfire Night
 
 **Aturan keputusan:** kalau Ep 16 dan 17 masih di bawah 500 tayangan setelah 24 jam, jangan lanjut menebak. Cek retensi dulu, dan uji Hook B/C di Ep 18 sebelum merekam yang lain.
+
+---
+
+## 6. Storyboard dan panel 1080 × 1920
+
+Storyboard diperbaiki mengikuti gaya Ep 11–15 (tata letak, spesifikasi, bar alur, panel 9:16 dengan teks menyatu di gambar).
+
+| | Ep 7–15 | Ep 16–20 |
+|---|---|---|
+| Resolusi / fps | 1080 × 1920, 30 fps | 1080 × 1920, 30 fps |
+| Durasi | 60 detik per episode | 60 detik per episode |
+| Panel | 8–10 per episode | 9 per episode (45 adegan) |
+| Tampilan game | Bersih, tanpa HUD | Bersih, tanpa HUD dan tanpa penanda |
+| Teks layar | Pill BARA oranye, subtitle putih tebal, watermark "Rimbora", kartu pilihan | Sama, termasuk kartu A/B/C dan kartu tebak angka |
+
+- `panel/e16-1.jpg` sampai `panel/e20-9.jpg`: 45 panel berukuran **1080 × 1920**, siap dipakai sebagai acuan frame video.
+- `storyboard.html`: lembar produksi yang sama dengan Ep 11–15 (menampilkan panel 540 × 960).
+- Subtitle di panel adalah potongan kalimat di tengah adegan. Dialog lengkap ada di bawah tiap panel dan di file `.srt`.
+- Karakter penonton di Ep 20 belum bisa muncul di panel karena hanya Bara yang dirender dari satu perangkat.
+- **Belum dibuat:** klip video 30 fps. Panel di sini masih gambar diam. Klipnya perlu gerak kamera tiap adegan.
